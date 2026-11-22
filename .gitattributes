@@ -1,0 +1,3 @@
+# Treat Unreal assets as binary
+*.uasset binary
+*.umap binary
