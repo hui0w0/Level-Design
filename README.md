@@ -2,7 +2,11 @@
 
 A first-person exploration level built in **Unreal Engine 5.8**. The player explores a castle environment with tunnels, a maze and a bridge, follows in-world signs and hints, and finds a key to unlock a locked door. Sound and particle effects set the mood throughout.
 
-![Level preview](Docs/preview.png)
+![Cave shrine lit by torches at the end of a tunnel](Docs/cave-shrine.webp)
+
+![Castle seen through a cave opening, with fireflies](Docs/castle-view.webp)
+
+![Canyon path leading to a cave entrance](Docs/canyon-entrance.webp)
 
 ## What I built
 
