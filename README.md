@@ -27,7 +27,7 @@ The project starts from Unreal's First Person template. Everything below is my o
 
 1. Clone the repository:
    ```
-   git clone https://github.com/hui0w0/Level-Design-Demo.git
+   git clone https://github.com/hui0w0/Level-Design.git
    ```
 2. Open `MyProject.uproject` in Unreal Engine 5.8.
 3. Open the main level, `Content/FirstPerson/Maps/scene`.
